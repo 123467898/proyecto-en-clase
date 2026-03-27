@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Longitudes</title>
+</head>
+<body>
+
+<script>
+let opcion = parseInt(prompt("1. Kilómetros\n2. Millas\n3. Metros"));
+let valor = parseFloat(prompt("Ingrese la medida"));
+
+let km, mi, m;
+
+switch(opcion){
+    case 1:
+        km = valor;
+        mi = km / 1.6093;
+        m = km * 1000;
+        break;
+
+    case 2:
+        mi = valor;
+        km = mi * 1.6093;
+        m = mi * 1609.34;
+        break;
+
+    case 3:
+        m = valor;
+        km = m / 1000;
+        mi = m / 1609.34;
+        break;
+}
+
+document.write("Kilómetros: " + km + "<br>");
+document.write("Millas: " + mi + "<br>");
+document.write("Metros: " + m);
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 1</title>
+</head>
+<body>
+
+<script>
+let num = prompt("Digite un número de 8 cifras");
+
+// Convertir a texto para separar dígitos
+if (num.length == 8) {
+
+    let d1 = parseInt(num[0]);
+    let d2 = parseInt(num[1]);
+    let d3 = parseInt(num[2]);
+    let d4 = parseInt(num[3]);
+    let d5 = parseInt(num[4]);
+    let d6 = parseInt(num[5]);
+    let d7 = parseInt(num[6]);
+    let d8 = parseInt(num[7]);
+
+    let suma = d4 + d5;
+    let multiplicacion = d1 * d8;
+    let resta = d7 - d2;
+    let potencia = d3 ** d6;
+
+    document.write("Suma: " + suma + "<br>");
+    document.write("Multiplicación: " + multiplicacion + "<br>");
+    document.write("Resta: " + resta + "<br>");
+    document.write("Potencia: " + potencia);
+
+} else {
+    document.write("Debe ingresar exactamente 8 cifras");
+}
+</script>
+
+</body>
+</html>
